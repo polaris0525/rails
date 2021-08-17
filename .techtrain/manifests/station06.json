@@ -4,8 +4,7 @@
   "prepare": [],
   "tests": [
     {
-      "type": "rspec",
-      "specFile": "./spec/station06"
+      "type": "interview"
     }
   ]
 }
